@@ -17,3 +17,17 @@ View your app in AI Studio: https://ai.studio/apps/drive/1cZ0yFSzlZffIqikK1GC9jO
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Türkçe Kurulum Talimatları
+
+1. Bağımlılıkları yükleyin: `npm install`
+2. `.env.local` dosyasında `GEMINI_API_KEY` anahtarını ayarlayın
+3. Uygulamayı çalıştırın: `npm run dev`
+4. Excel entegrasyonu için `start-excel-server.bat` dosyasını çalıştırın
+
+## Features / Özellikler
+
+- 🤖 AI-powered formula generation / AI destekli formül oluşturma
+- 📊 VBA macro assistant / VBA makro yardımcısı
+- 🇹🇷 Turkish language support / Türkçe dil desteği
+- 📁 Excel file upload and analysis / Excel dosya yükleme ve analiz
