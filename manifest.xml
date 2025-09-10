@@ -15,14 +15,14 @@
   <Description DefaultValue="AI destekli Excel formül ve makro yardımcısı"/>
   
   <!-- Kendi ikonlarımızı kullanıyoruz -->
-  <IconUrl DefaultValue="https://assitexcel.vercel.app/icon-16.png"/>
-  <HighResolutionIconUrl DefaultValue="https://assitexcel.vercel.app/icon-64.png"/>
+  <IconUrl DefaultValue="https://excelboot.vercel.app/icon-16.png"/>
+  <HighResolutionIconUrl DefaultValue="https://excelboot.vercel.app/icon-64.png"/>
   
-  <SupportUrl DefaultValue="https://assitexcel.vercel.app/" />
+  <SupportUrl DefaultValue="https://excelboot.vercel.app/" />
   
   <!-- Geliştirme için localhost kullanıyoruz -->
   <AppDomains>
-    <AppDomain>https://assitexcel.vercel.app</AppDomain>
+    <AppDomain>https://excelboot.vercel.app</AppDomain>
   </AppDomains>
   
   <Hosts>
@@ -30,7 +30,7 @@
   </Hosts>
   
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://assitexcel.vercel.app/?excel=true" />
+    <SourceLocation DefaultValue="https://excelboot.vercel.app/?excel=true" />
   </DefaultSettings>
   
   <Permissions>ReadWriteDocument</Permissions>
@@ -76,12 +76,12 @@
     <Resources>
       <bt:Images>
         <!-- Yerel ikonları kullanıyoruz -->
-        <bt:Image id="ExcelBotAI.Icon16" DefaultValue="https://assitexcel.vercel.app/icon-16.png" />
-        <bt:Image id="ExcelBotAI.Icon32" DefaultValue="https://assitexcel.vercel.app/icon-64.png" />
-        <bt:Image id="ExcelBotAI.Icon80" DefaultValue="https://assitexcel.vercel.app/icon-64.png" />
+        <bt:Image id="ExcelBotAI.Icon16" DefaultValue="https://excelboot.vercel.app/icon-16.png" />
+        <bt:Image id="ExcelBotAI.Icon32" DefaultValue="https://excelboot.vercel.app/icon-64.png" />
+        <bt:Image id="ExcelBotAI.Icon80" DefaultValue="https://excelboot.vercel.app/icon-64.png" />
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="ExcelBotAI.Taskpane.Url" DefaultValue="https://assitexcel.vercel.app/?excel=true" />
+        <bt:Url id="ExcelBotAI.Taskpane.Url" DefaultValue="https://excelboot.vercel.app/?excel=true" />
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="ExcelBotAI.TaskpaneButton.Label" DefaultValue="ExcelBot AI" />
