@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:http": "cross-env VITE_HTTPS=false vite --host --port 5175",
     "dev:https": "vite --host --port 5175",
     "build": "vite build",
     "build:addin": "vite build --mode production",
@@ -38,7 +39,9 @@
     "@types/node": "^22.14.0",
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
     "@vitejs/plugin-react-swc": "^3.7.0",
+    "cross-env": "^10.0.0",
     "jsdom": "^26.1.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0",

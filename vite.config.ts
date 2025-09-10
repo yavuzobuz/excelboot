@@ -35,7 +35,13 @@ export default defineConfig(({ mode }) => {
   }
 
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [
+      react({
+        jsxImportSource: 'react',
+        plugins: [],
+      }),
+      tailwindcss()
+    ],
     define: {
       'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
       'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY)
@@ -53,7 +59,7 @@ export default defineConfig(({ mode }) => {
       port: 5175,
       strictPort: true,
       host: true,
-      https: httpsConfig,
+      https: process.env.VITE_HTTPS === 'false' ? false : httpsConfig,
       cors: true,
       headers: {
         'Access-Control-Allow-Origin': '*',

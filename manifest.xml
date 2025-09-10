@@ -6,8 +6,8 @@
   xsi:type="TaskPaneApp">
   
   <!-- Temel Ayarlar -->
-  <Id>12345678-1234-1234-1234-123456789012</Id>
-  <Version>1.0.1.0</Version>
+  <Id>87654321-4321-4321-4321-210987654321</Id>
+  <Version>1.0.2.0</Version>
   <ProviderName>ExcelBot AI</ProviderName>
   <DefaultLocale>tr-TR</DefaultLocale>
   
@@ -15,15 +15,14 @@
   <Description DefaultValue="AI destekli Excel formül ve makro yardımcısı"/>
   
   <!-- Kendi ikonlarımızı kullanıyoruz -->
-  <IconUrl DefaultValue="https://localhost:5175/icon-16.png"/>
-  <HighResolutionIconUrl DefaultValue="https://localhost:5175/icon-64.png"/>
+  <IconUrl DefaultValue="https://assitexcel.vercel.app/icon-16.png"/>
+  <HighResolutionIconUrl DefaultValue="https://assitexcel.vercel.app/icon-64.png"/>
   
-  <SupportUrl DefaultValue="https://localhost:5175/" />
+  <SupportUrl DefaultValue="https://assitexcel.vercel.app/" />
   
   <!-- Geliştirme için localhost kullanıyoruz -->
   <AppDomains>
-    <AppDomain>https://localhost:5175</AppDomain>
-    <AppDomain>https://127.0.0.1:5175</AppDomain>
+    <AppDomain>https://assitexcel.vercel.app</AppDomain>
   </AppDomains>
   
   <Hosts>
@@ -31,7 +30,7 @@
   </Hosts>
   
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://localhost:5175/taskpane.html" />
+    <SourceLocation DefaultValue="https://assitexcel.vercel.app/?excel=true" />
   </DefaultSettings>
   
   <Permissions>ReadWriteDocument</Permissions>
@@ -77,12 +76,12 @@
     <Resources>
       <bt:Images>
         <!-- Yerel ikonları kullanıyoruz -->
-        <bt:Image id="ExcelBotAI.Icon16" DefaultValue="https://localhost:5175/icon-16.png" />
-        <bt:Image id="ExcelBotAI.Icon32" DefaultValue="https://localhost:5175/icon-64.png" />
-        <bt:Image id="ExcelBotAI.Icon80" DefaultValue="https://localhost:5175/icon-64.png" />
+        <bt:Image id="ExcelBotAI.Icon16" DefaultValue="https://assitexcel.vercel.app/icon-16.png" />
+        <bt:Image id="ExcelBotAI.Icon32" DefaultValue="https://assitexcel.vercel.app/icon-64.png" />
+        <bt:Image id="ExcelBotAI.Icon80" DefaultValue="https://assitexcel.vercel.app/icon-64.png" />
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="ExcelBotAI.Taskpane.Url" DefaultValue="https://localhost:5175/taskpane.html" />
+        <bt:Url id="ExcelBotAI.Taskpane.Url" DefaultValue="https://assitexcel.vercel.app/?excel=true" />
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="ExcelBotAI.TaskpaneButton.Label" DefaultValue="ExcelBot AI" />
