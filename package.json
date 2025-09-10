@@ -1,0 +1,47 @@
+{
+  "name": "excel-formul-yardimcisi",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:https": "vite --host --port 5175",
+    "build": "vite build",
+    "build:addin": "vite build --mode production",
+    "preview": "vite preview",
+    "preview:https": "vite preview --host --port 5175",
+    "generate-cert": "mkdir -p certs && mkcert -install && mkcert -key-file ./certs/localhost-key.pem -cert-file ./certs/localhost.pem localhost 127.0.0.1",
+    "setup-https": "npm run generate-cert",
+    "start:addin": "npm run dev:https",
+    "validate:manifest": "echo 'Manifest validation - check manifest.xml syntax'",
+    "deploy:addin": "npm run build:addin && npm run preview:https",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest --coverage",
+    "test:ui": "vitest --ui"
+  },
+  "dependencies": {
+    "@google/genai": "^1.16.0",
+    "@supabase/supabase-js": "^2.57.2",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/office-js": "^1.0.376",
+    "bcryptjs": "^3.0.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tailwindcss": "^4.1.13"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react-swc": "^3.7.0",
+    "jsdom": "^26.1.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExcelBot AI - Excel Add-in</title>
+    
+    <!-- Office.js - Excel Add-in için zorunlu -->
+    <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+    
+    <!-- Diğer gerekli script'ler -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- React Import Map -->
+    <script type="importmap">
+    {
+      "imports": {
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+        "react/": "https://aistudiocdn.com/react@^19.1.1/",
+        "react": "https://aistudiocdn.com/react@^19.1.1/",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.16.0"
+      }
+    }
+    </script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/index.css">
+    <link rel="stylesheet" href="/styles/excel-addin.css">
+    <link rel="stylesheet" href="/styles/accessibility.css">
+    <link rel="stylesheet" href="/styles/ui-improvements.css">
+    
+    <!-- Excel Context Parameter - moved to Office.js initialization -->
+    <script>
+      console.log('=== TASKPANE CONTEXT CHECK ===');
+      console.log('Current URL:', window.location.href);
+      console.log('User Agent:', navigator.userAgent);
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 excel-mode">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    
+    <!-- Excel Add-in başlatma script'i -->
+    <script>
+      console.log('=== TASKPANE.HTML LOADING ===');
+      console.log('Office available:', typeof Office !== 'undefined');
+      
+      // Office.js güvenli yükleme
+      function initializeOffice() {
+        if (typeof Office !== 'undefined' && Office.onReady) {
+          console.log('Office.js found, initializing...');
+          Office.onReady(function(info) {
+            console.log('✅ Office.js ready! Host:', info.host);
+            console.log('Platform:', info.platform);
+            
+            // Excel specific initialization
+            if (info.host === Office.HostType.Excel) {
+              console.log('✅ ExcelBot AI: Excel context detected');
+              document.body.classList.add('excel-addin-mode');
+              
+              // Excel modunu URL'e ekle (Excel WebView uyumlu)
+              try {
+                if (window.location.search.indexOf('excel=true') === -1 && window.history && typeof window.history.replaceState === 'function') {
+                  const separator = window.location.search ? '&' : '?';
+                  const newUrl = window.location.pathname + window.location.search + separator + 'excel=true&mode=addin';
+                  console.log('Setting Excel mode URL:', newUrl);
+                  window.history.replaceState(null, '', newUrl);
+                }
+              } catch (e) {
+                console.log('History API not available in Excel WebView, continuing without URL update');
+              }
+            } else {
+              console.log('⚠️ Non-Excel host detected:', info.host);
+            }
+          });
+        } else {
+          console.log('❌ Office.js not available, retrying...');
+          // 100ms sonra tekrar dene
+          setTimeout(initializeOffice, 100);
+        }
+      }
+      
+      // Sayfa yüklendikten sonra başlat
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initializeOffice);
+      } else {
+        initializeOffice();
+      }
+    </script>
+  </body>
+</html>

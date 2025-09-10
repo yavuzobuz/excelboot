@@ -1,0 +1,328 @@
+/* UI Improvements - Contrast and Consistency */
+
+/* Button contrast improvements */
+.navbar-register-button {
+  background: #059669 !important;
+  border: 1px solid #047857 !important;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(5, 150, 105, 0.2);
+  transition: all 0.2s ease;
+}
+
+.navbar-register-button:hover {
+  background: #047857 !important;
+  border-color: #065f46 !important;
+  box-shadow: 0 4px 8px rgba(5, 150, 105, 0.3);
+  transform: translateY(-1px);
+}
+
+.navbar-register-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.3);
+}
+
+/* Navbar button improvements for better contrast */
+.nav-button-primary {
+  background: #10b981;
+  color: white;
+  border: 1px solid #059669;
+  font-weight: 600;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.nav-button-primary:hover {
+  background: #059669;
+  border-color: #047857;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(16, 185, 129, 0.2);
+}
+
+.nav-button-secondary {
+  background: white;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  font-weight: 500;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.nav-button-secondary:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+  color: #111827;
+}
+
+/* Icon button improvements */
+.icon-button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.icon-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.icon-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+}
+
+/* Text contrast improvements */
+.text-high-contrast {
+  color: #111827 !important;
+  font-weight: 600;
+}
+
+.text-medium-contrast {
+  color: #374151 !important;
+  font-weight: 500;
+}
+
+.text-low-contrast {
+  color: #6b7280 !important;
+  font-weight: 400;
+}
+
+/* Improved gradient backgrounds */
+.gradient-emerald-strong {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  border: 1px solid #047857;
+}
+
+.gradient-emerald-strong:hover {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+}
+
+/* Enhanced shadow system */
+.shadow-soft {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.shadow-medium {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.shadow-strong {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+/* Better focus states */
+.focus-ring {
+  transition: box-shadow 0.2s ease;
+}
+
+.focus-ring:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+}
+
+/* Consistent border radius */
+.rounded-consistent {
+  border-radius: 8px;
+}
+
+.rounded-consistent-lg {
+  border-radius: 12px;
+}
+
+/* Typography improvements */
+.font-display {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+/* Loading state improvements */
+.loading-shimmer {
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Enhanced hover states */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Color accessibility improvements */
+.bg-success {
+  background-color: #10b981;
+  color: white;
+}
+
+.bg-warning {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.bg-error {
+  background-color: #ef4444;
+  color: white;
+}
+
+.bg-info {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Mobile touch targets */
+@media (max-width: 768px) {
+  .touch-target {
+    min-height: 48px;
+    min-width: 48px;
+    padding: 12px;
+  }
+}
+
+/* Dark mode preparations */
+@media (prefers-color-scheme: dark) {
+  .auto-dark-bg {
+    background-color: #1f2937;
+    color: #f9fafb;
+  }
+  
+  .auto-dark-border {
+    border-color: #374151;
+  }
+}
+
+/* Animation performance */
+.gpu-accelerated {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+/* Better spacing system */
+.space-consistent > * + * {
+  margin-top: 1rem;
+}
+
+.space-consistent-sm > * + * {
+  margin-top: 0.5rem;
+}
+
+.space-consistent-lg > * + * {
+  margin-top: 1.5rem;
+}
+
+/* Form element improvements */
+.input-enhanced {
+  padding: 12px 16px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.input-enhanced:focus {
+  outline: none;
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+/* Better table styles */
+.table-enhanced {
+  border-collapse: collapse;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.table-enhanced th {
+  background-color: #f9fafb;
+  font-weight: 600;
+  color: #374151;
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.table-enhanced td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.table-enhanced tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Modal improvements */
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Notification improvements */
+.notification {
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notification-success {
+  background-color: #d1fae5;
+  color: #065f46;
+  border: 1px solid #10b981;
+}
+
+.notification-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #ef4444;
+}
+
+.notification-warning {
+  background-color: #fef3c7;
+  color: #92400e;
+  border: 1px solid #f59e0b;
+}
+
+.notification-info {
+  background-color: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #3b82f6;
+}

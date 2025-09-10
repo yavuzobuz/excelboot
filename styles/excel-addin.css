@@ -1,0 +1,387 @@
+/* Excel Add-in Specific Styles */
+
+/* Excel mode için genel ayarlar */
+.excel-mode {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Excel arayüzü için özel konteyner */
+.excel-interface {
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Excel içeriği için */
+.excel-content {
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* Scrollbar Excel teması */
+.excel-interface ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.excel-interface ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.excel-interface ::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.excel-interface ::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Excel mode'da gizlenecek web elementleri */
+.excel-mode .web-only {
+  display: none !important;
+}
+
+/* Excel eklenti için responsive ayarlar */
+@media (max-width: 400px) {
+  .excel-interface {
+    font-size: 13px;
+  }
+  
+  .excel-interface .p-6 {
+    padding: 1rem !important;
+  }
+  
+  .excel-interface .space-y-6 > * + * {
+    margin-top: 1rem !important;
+  }
+}
+
+/* Excel mode için buton stilleri */
+.excel-mode button {
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+/* Excel mode için input ve textarea stilleri */
+.excel-mode input,
+.excel-mode textarea {
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+/* Excel mode için kart stilleri */
+.excel-mode .bg-white {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+/* Excel welcome page için özel stiller */
+.excel-welcome-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+
+/* Excel app view için kompakt layout */
+.excel-app-container {
+  padding: 16px;
+  gap: 12px;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Excel mode için tablo stilleri */
+.excel-mode table {
+  font-size: 12px;
+}
+
+.excel-mode .table-container {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+/* Error ve success mesajları için */
+.excel-mode .alert {
+  font-size: 13px;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+/* Loading state için */
+.excel-mode .loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Excel eklenti header */
+.excel-header {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Modal ve popup'lar Excel eklenti içinde küçük olmalı */
+.excel-mode .modal-content {
+  max-width: 90vw;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+/* Fokus göstergeleri Excel temasına uygun */
+.excel-mode *:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Excel mode için özel grid layout */
+.excel-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 480px) {
+  .excel-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Animation optimizations for Excel add-in */
+.excel-mode * {
+  animation-duration: 0.2s !important;
+  transition-duration: 0.2s !important;
+}
+
+/* Excel mode için text size adjustments */
+.excel-mode h1 { font-size: 1.25rem; font-weight: 700; }
+.excel-mode h2 { font-size: 1.125rem; font-weight: 600; }
+.excel-mode h3 { font-size: 1rem; font-weight: 600; }
+.excel-mode p, .excel-mode div { font-size: 0.875rem; }
+.excel-mode small { font-size: 0.75rem; }
+
+/* Compact spacing for Excel mode */
+.excel-mode .space-y-2 > * + * { margin-top: 0.5rem; }
+.excel-mode .space-y-3 > * + * { margin-top: 0.75rem; }
+.excel-mode .space-y-4 > * + * { margin-top: 1rem; }
+
+/* Ensure proper contrast in Excel theme */
+.excel-mode .text-slate-600 { color: #475569; }
+.excel-mode .text-slate-700 { color: #334155; }
+.excel-mode .text-slate-800 { color: #1e293b; }
+
+/* Excel Add-in Specific Styles */
+
+/* Excel mode için genel ayarlar */
+.excel-mode {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Excel arayüzü için özel konteyner */
+.excel-interface {
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Excel içeriği için */
+.excel-content {
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* Scrollbar Excel teması */
+.excel-interface ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.excel-interface ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.excel-interface ::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.excel-interface ::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Excel mode'da gizlenecek web elementleri */
+.excel-mode .web-only {
+  display: none !important;
+}
+
+/* Excel eklenti için responsive ayarlar */
+@media (max-width: 400px) {
+  .excel-interface {
+    font-size: 13px;
+  }
+  
+  .excel-interface .p-6 {
+    padding: 1rem !important;
+  }
+  
+  .excel-interface .space-y-6 > * + * {
+    margin-top: 1rem !important;
+  }
+}
+
+/* Excel mode için buton stilleri */
+.excel-mode button {
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+/* Excel mode için input ve textarea stilleri */
+.excel-mode input,
+.excel-mode textarea {
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+/* Excel mode için kart stilleri */
+.excel-mode .bg-white {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+/* Excel welcome page için özel stiller */
+.excel-welcome-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+
+/* Excel app view için kompakt layout */
+.excel-app-container {
+  padding: 16px;
+  gap: 12px;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Excel mode için tablo stilleri */
+.excel-mode table {
+  font-size: 12px;
+}
+
+.excel-mode .table-container {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+/* Error ve success mesajları için */
+.excel-mode .alert {
+  font-size: 13px;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+/* Loading state için */
+.excel-mode .loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Excel eklenti header */
+.excel-header {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Modal ve popup'lar Excel eklenti içinde küçük olmalı */
+.excel-mode .modal-content {
+  max-width: 90vw;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+/* Fokus göstergeleri Excel temasına uygun */
+.excel-mode *:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Excel mode için özel grid layout */
+.excel-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 480px) {
+  .excel-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Animation optimizations for Excel add-in */
+.excel-mode * {
+  animation-duration: 0.2s !important;
+  transition-duration: 0.2s !important;
+}
+
+/* Excel mode için text size adjustments */
+.excel-mode h1 { font-size: 1.25rem; font-weight: 700; }
+.excel-mode h2 { font-size: 1.125rem; font-weight: 600; }
+.excel-mode h3 { font-size: 1rem; font-weight: 600; }
+.excel-mode p, .excel-mode div { font-size: 0.875rem; }
+.excel-mode small { font-size: 0.75rem; }
+
+/* Compact spacing for Excel mode */
+.excel-mode .space-y-2 > * + * { margin-top: 0.5rem; }
+.excel-mode .space-y-3 > * + * { margin-top: 0.75rem; }
+.excel-mode .space-y-4 > * + * { margin-top: 1rem; }
+
+/* Ensure proper contrast in Excel theme */
+.excel-mode .text-slate-600 { color: #475569; }
+.excel-mode .text-slate-700 { color: #334155; }
+.excel-mode .text-slate-800 { color: #1e293b; }

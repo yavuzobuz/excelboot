@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/* Gradient text animation */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Additional animations for enhanced effects */
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-sparkle {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Excel Mode Styles */
+.excel-mode .navbar,
+.excel-mode .footer,
+.excel-mode .sidebar,
+.excel-mode .landing-header,
+.excel-mode .landing-footer,
+.excel-mode .navigation-menu,
+.excel-mode .auth-buttons {
+  display: none !important;
+}
+
+.excel-mode .main-content {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.excel-mode .app-container {
+  min-height: 100vh !important;
+  padding: 10px !important;
+}
+
+.excel-mode body {
+  overflow: hidden !important;
+}
+
+/* Excel mode için minimal layout */
+.excel-mode .excel-interface {
+  height: 100vh !important;
+  max-height: 100vh !important;
+  overflow: auto !important;
+}
+
+.excel-mode .excel-header {
+  padding: 8px 16px !important;
+  background: #f8f9fa !important;
+  border-bottom: 1px solid #e9ecef !important;
+}
+
+.excel-mode .excel-content {
+  padding: 16px !important;
+  height: calc(100vh - 60px) !important;
+  overflow-y: auto !important;
+}
+
+/* Web Mode Styles */
+.web-mode {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.web-mode .navbar,
+.web-mode .footer,
+.web-mode .sidebar,
+.web-mode .landing-header,
+.web-mode .landing-footer,
+.web-mode .navigation-menu,
+.web-mode .auth-buttons {
+  display: block !important;
+}
+
+.web-mode .main-content {
+  padding: 20px;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.web-mode .app-container {
+  min-height: 100vh;
+  padding: 0;
+}
+
+/* Excel mode için body overflow kontrolü */
+.excel-mode {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.excel-mode .app-container {
+  width: 100% !important;
+  height: 100vh !important;
+  max-width: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
