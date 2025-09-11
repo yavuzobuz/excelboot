@@ -2,26 +2,22 @@
 <OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
-  xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
   xsi:type="TaskPaneApp">
-  
-  <!-- Temel Ayarlar -->
-  <Id>87654321-4321-4321-4321-210987654321</Id>
-  <Version>1.0.2.0</Version>
+
+  <Id>ExcelBot-AI-2024-{12345678-9ABC-DEF0-1234-567890ABCDEF}</Id>
+  <Version>1.0.0.0</Version>
   <ProviderName>ExcelBot AI</ProviderName>
-  <DefaultLocale>tr-TR</DefaultLocale>
+  <DefaultLocale>en-US</DefaultLocale>
   
-  <DisplayName DefaultValue="ExcelBot AI Formül Yardımcısı" />
-  <Description DefaultValue="AI destekli Excel formül ve makro yardımcısı"/>
+  <DisplayName DefaultValue="ExcelBot AI" />
+  <Description DefaultValue="AI Excel Assistant" />
   
-  <!-- Kendi ikonlarımızı kullanıyoruz -->
-  <IconUrl DefaultValue="https://excelboot.vercel.app/icon-16.png"/>
-  <HighResolutionIconUrl DefaultValue="https://excelboot.vercel.app/icon-64.png"/>
+  <IconUrl DefaultValue="https://localhost:5175/icon-16.png" />
   
-  <SupportUrl DefaultValue="https://excelboot.vercel.app/" />
+  <SupportUrl DefaultValue="https://localhost:5175" />
   
-  <!-- Geliştirme için localhost kullanıyoruz -->
   <AppDomains>
+    <AppDomain>https://localhost:5175</AppDomain>
     <AppDomain>https://excelboot.vercel.app</AppDomain>
   </AppDomains>
   
@@ -30,66 +26,9 @@
   </Hosts>
   
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://excelboot.vercel.app/?excel=true" />
+    <SourceLocation DefaultValue="https://localhost:5175/?excel=true" />
   </DefaultSettings>
   
   <Permissions>ReadWriteDocument</Permissions>
   
-  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
-    <Hosts>
-      <Host xsi:type="Workbook">
-        <DesktopFormFactor>
-          <ExtensionPoint xsi:type="PrimaryCommandSurface">
-            <OfficeTab id="TabHome">
-              <Group id="ExcelBotAI.Group">
-                <Label resid="ExcelBotAI.GroupLabel" />
-                <Icon>
-                  <bt:Image size="16" resid="ExcelBotAI.Icon16" />
-                  <bt:Image size="32" resid="ExcelBotAI.Icon32" />
-                  <bt:Image size="80" resid="ExcelBotAI.Icon80" />
-                </Icon>
-                
-                <Control xsi:type="Button" id="ExcelBotAI.TaskpaneButton">
-                  <Label resid="ExcelBotAI.TaskpaneButton.Label" />
-                  <Supertip>
-                    <Title resid="ExcelBotAI.TaskpaneButton.Label" />
-                    <Description resid="ExcelBotAI.Tooltip" />
-                  </Supertip>
-                  <Icon>
-                    <bt:Image size="16" resid="ExcelBotAI.Icon16" />
-                    <bt:Image size="32" resid="ExcelBotAI.Icon32" />
-                    <bt:Image size="80" resid="ExcelBotAI.Icon80" />
-                  </Icon>
-                  
-                  <Action xsi:type="ShowTaskpane">
-                    <TaskpaneId>ButtonId1</TaskpaneId>
-                    <SourceLocation resid="ExcelBotAI.Taskpane.Url" />
-                  </Action>
-                </Control>
-              </Group>
-            </OfficeTab>
-          </ExtensionPoint>
-        </DesktopFormFactor>
-      </Host>
-    </Hosts>
-    
-    <Resources>
-      <bt:Images>
-        <!-- Yerel ikonları kullanıyoruz -->
-        <bt:Image id="ExcelBotAI.Icon16" DefaultValue="https://excelboot.vercel.app/icon-16.png" />
-        <bt:Image id="ExcelBotAI.Icon32" DefaultValue="https://excelboot.vercel.app/icon-64.png" />
-        <bt:Image id="ExcelBotAI.Icon80" DefaultValue="https://excelboot.vercel.app/icon-64.png" />
-      </bt:Images>
-      <bt:Urls>
-        <bt:Url id="ExcelBotAI.Taskpane.Url" DefaultValue="https://excelboot.vercel.app/?excel=true" />
-      </bt:Urls>
-      <bt:ShortStrings>
-        <bt:String id="ExcelBotAI.TaskpaneButton.Label" DefaultValue="ExcelBot AI" />
-        <bt:String id="ExcelBotAI.GroupLabel" DefaultValue="AI Yardımcı" />
-      </bt:ShortStrings>
-      <bt:LongStrings>
-        <bt:String id="ExcelBotAI.Tooltip" DefaultValue="AI destekli formül ve makro yardımcısını aç" />
-      </bt:LongStrings>
-    </Resources>
-  </VersionOverrides>
 </OfficeApp>
